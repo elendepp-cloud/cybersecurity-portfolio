@@ -76,9 +76,6 @@ The service allowed users to import and export game save files through the FailS
 I investigated the import functionality and the save file format.
 
 **Evidence — Cloud Save Import**
-
-![FailStation Cloud Save import interface](images/01-cloud-import.png)
-
 *The import interface used to submit the save file `flapital.prf`.*
 
 ## 4. Initial Access — Lua Code Execution
@@ -134,7 +131,7 @@ The `user.txt` file was located during this stage.
 
 
 *Shell running as `fs-leaderboard`, with `user.txt` located.*
-<img width="1920" height="1140" alt="Screenshot 2026-12-30 163515" src="https://github.com/user-attachments/assets/509785c5-3882-41b6-b0f2-85a1f8adf08b" />
+<img width="1920" height="1140" alt="Screenshot 2026-12-30 154536" src="https://github.com/user-attachments/assets/1f71b189-a05f-4b9f-8482-9ff9e2e69ea7" />
 
 *And i guss we got root but something went wrong*
 
